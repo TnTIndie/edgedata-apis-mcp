@@ -4,29 +4,29 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/TnTIndie/edgedata-apis-mcp/blob/main/LICENSE)
 [![EdgeData APIs MCP server](https://mcprush.com/badge/edgedata-apis-mcp/card.svg)](https://mcprush.com/to/edgedata-apis-mcp?ref=badge)
 
-Give **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, **Claude Code**, **Antigravity**, and any MCP-compatible AI agent instant access to **11 real-time, Cloudflare-edge-cached data APIs** (**23 curated MCP tools**) powered by **EdgeData APIs** on RapidAPI Hub.
+Give **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, **Claude Code**, **Antigravity**, and any MCP-compatible AI agent instant access to **11 real-time, Cloudflare-edge-cached data APIs** (**32 curated MCP tools**) powered by **EdgeData APIs** on RapidAPI Hub.
 
-- **Zero API maintenance:** One `RAPIDAPI_KEY` unlocks 23 structured, low-latency tools backed by official public-domain & authoritative feeds (SEC EDGAR, FDA, ClinicalTrials.gov, ECB, U.S. Treasury, World Bank, NOAA Aviation Weather, USGS Earthquakes, NASA EONET, NOAA SWPC, OSV, CISA KEV, Polymarket, Kalshi, DeFiLlama, Hyperliquid, OKX, Gate.io, dYdX, and direct company ATS boards).
+- **Zero API maintenance:** One `RAPIDAPI_KEY` unlocks 32 structured, low-latency tools backed by official public-domain & authoritative feeds (SEC EDGAR, FDA, ClinicalTrials.gov, ECB, U.S. Treasury, World Bank, NOAA Aviation Weather, USGS Earthquakes, NASA EONET, NOAA SWPC, OSV, CISA KEV, Polymarket, Kalshi, DeFiLlama, Hyperliquid, OKX, Gate.io, dYdX, and direct company ATS boards).
 - **Free `$0/mo` starter tier** with strict Hard Limits (zero surprise overages) on all 11 APIs.
 - **100% monitored Cloudflare Edge** (`100% SLA` health checks).
 
 ---
 
-## Included Tools (11 Live APIs / 23 Tools)
+## Included Tools (11 Live APIs / 32 Tools)
 
 | # | Domain | MCP Tools | RapidAPI Hub Listing |
 | :-: | :--- | :--- | :--- |
 | 1 | **Prediction Markets** | `prediction_markets_search`, `prediction_markets_arbitrage` | [Prediction Markets Unified API (Polymarket + Kalshi)](https://rapidapi.com/tamnt/api/prediction-markets-unified-api-polymarket-kalshi) |
-| 2 | **SEC EDGAR Financials** | `sec_company_financials`, `sec_filings_search`, `sec_form_d_startups` | [SEC EDGAR Company Filings, XBRL Financials & Search API](https://rapidapi.com/tamnt/api/sec-edgar-company-filings-xbrl-financials-search-api) |
-| 3 | **FDA & Clinical Trials** | `fda_drug_safety_brief`, `fda_drug_interactions`, `clinical_trials_search` | [FDA Drug Safety, Recalls & Clinical Trials API](https://rapidapi.com/tamnt/api/fda-drug-safety-recalls-clinical-trials-api) |
+| 2 | **SEC EDGAR Financials** | `sec_company_financials`, `sec_filings_search`, `sec_form_d_startups`, `sec_insider_transactions`, `sec_13f_holdings`, `sec_latest_filings` | [SEC EDGAR Company Filings, XBRL Financials & Search API](https://rapidapi.com/tamnt/api/sec-edgar-company-filings-xbrl-financials-search-api) |
+| 3 | **FDA & Clinical Trials** | `fda_drug_safety_brief`, `fda_drug_interactions`, `fda_reaction_top_drugs`, `clinical_trials_search` (also near a lat/lon) | [FDA Drug Safety, Recalls & Clinical Trials API](https://rapidapi.com/tamnt/api/fda-drug-safety-recalls-clinical-trials-api) |
 | 4 | **Crypto Funding & DeFi** | `crypto_funding_arbitrage`, `defi_protocol_tvl` | [Crypto Perpetual Funding Rates, Arbitrage & DeFi TVL API](https://rapidapi.com/tamnt/api/crypto-perpetual-funding-rates-arbitrage-defi-tvl-api) |
 | 5 | **AI Models & LLM Pricing** | `llm_pricing_compare`, `ai_cost_estimate` | [AI Models, LLM Pricing, Benchmarks & Hugging Face API](https://rapidapi.com/tamnt/api/ai-models-llm-pricing-benchmarks-hugging-face-api) |
-| 6 | **OSS Package Security** | `oss_package_audit`, `cisa_kev_exploits` | [OSS Package Security, Vulnerabilities & Supply-Chain API](https://rapidapi.com/tamnt/api/oss-package-security-vulnerabilities-supply-chain-api) |
-| 7 | **Global FX & Macro** | `fx_convert_and_rates`, `world_bank_macro`, `us_treasury_debt` | [Global FX Rates, World Bank Macro & US Treasury API](https://rapidapi.com/tamnt/api/global-fx-rates-world-bank-macro-us-treasury-api) |
+| 6 | **OSS Package Security** | `oss_package_audit`, `cisa_kev_exploits`, `cve_search` | [OSS Package Security, Vulnerabilities & Supply-Chain API](https://rapidapi.com/tamnt/api/oss-package-security-vulnerabilities-supply-chain-api) |
+| 7 | **Global FX & Macro** | `fx_convert_and_rates`, `world_bank_macro`, `us_treasury_debt`, `treasury_yield_curve`, `us_reference_rates`, `us_mortgage_rates` | [Global FX Rates, World Bank Macro & US Treasury API](https://rapidapi.com/tamnt/api/global-fx-rates-world-bank-macro-us-treasury-api) |
 | 8 | **Shopify Intelligence** | `shopify_store_detect`, `shopify_products_list` | [Shopify Store Products & Catalog Fast API](https://rapidapi.com/tamnt/api/shopify-store-products-catalog-fast-api) |
 | 9 | **Tech Stack Detector** | `tech_stack_detect` | [Tech Stack & Website Metadata Detector API](https://rapidapi.com/tamnt/api/tech-stack-website-metadata-detector-api) |
 | 10 | **Remote & ATS Jobs** | `remote_jobs_search` | [Remote & ATS Jobs Aggregator API](https://rapidapi.com/tamnt/api/remote-ats-jobs-aggregator-api-greenhouse-lever-ashby) |
-| 11 | **Aviation, Quakes & Space** | `aviation_airport_briefing`, `earthquakes_and_space_weather` | [Aviation Weather, Earthquakes & Space Hazards API](https://rapidapi.com/tamnt/api/aviation-weather-earthquakes-space-hazards-api) |
+| 11 | **Aviation, Quakes & Space** | `aviation_airport_briefing`, `earthquakes_and_space_weather`, `earthquakes_search` | [Aviation Weather, Earthquakes & Space Hazards API](https://rapidapi.com/tamnt/api/aviation-weather-earthquakes-space-hazards-api) |
 
 ---
 

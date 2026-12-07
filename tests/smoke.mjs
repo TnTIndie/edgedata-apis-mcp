@@ -18,7 +18,7 @@ const client = new Client({ name: 'edgedata-smoke-client', version: '1.0.0' });
 try {
   await client.connect(transport);
   const { tools } = await client.listTools();
-  assert.ok(tools.length === 23, `Expected 23 MCP tools, got ${tools.length}`);
+  assert.ok(tools.length === 32, `Expected 32 MCP tools, got ${tools.length}`);
 
   // Verify graceful fail-closed message when RAPIDAPI_KEY is unset
   const res = await client.callTool({
